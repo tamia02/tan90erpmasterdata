@@ -1,0 +1,10 @@
+{
+  "name": "Tan90 Master Data & Configuration",
+  "short_name": "Tan90 Masters",
+  "start_url": "./index.html#/dashboard",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "description": "Enterprise master data and configuration control center",
+  "icons": []
+}

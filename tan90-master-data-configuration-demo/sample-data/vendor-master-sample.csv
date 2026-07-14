@@ -1,0 +1,2 @@
+code,name,gstin,gstStatus,category,state,city,contact,phone,email,paymentTerms,rating,portalEnabled,approvalStatus
+VEN-DEMO,Demo Vendor,27ABCDE1234F1Z5,pending,Chemicals,Maharashtra,Mumbai,Demo Contact,+919999999999,demo@example.com,30 Days,4.0,Yes,draft

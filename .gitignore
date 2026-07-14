@@ -1,0 +1,14 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Laravel module: this repo is a drop-in module, not a bootstrapped app,
+# but ignore the usual Laravel runtime/dependency artifacts in case it's
+# ever installed in place.
+tan90-master-data-laravel-module/vendor/
+tan90-master-data-laravel-module/node_modules/
+tan90-master-data-laravel-module/.env
+tan90-master-data-laravel-module/storage/*.key

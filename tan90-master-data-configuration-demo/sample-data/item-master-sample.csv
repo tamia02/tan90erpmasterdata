@@ -1,0 +1,3 @@
+sku,code,name,category,uom,hsn,maskingCode,qcRequired,batchTracking,temperature,storage,reorderLevel,standardCost,approvalStatus
+TNRM-DEMO,TNRM99,Demo Chemical,Chemicals,KG,28261990,DCH,Yes,Yes,Ambient,Chemical Safe Zone,100 KG,₹100.00,draft
+TNPK-DEMO,TNPK99,Demo Panel,Packaging Materials - Panels,NOS,39269099,DPN,Yes,Optional,Ambient,Packaging Zone,500 NOS,₹20.00,draft
